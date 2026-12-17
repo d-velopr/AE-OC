@@ -1,33 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>
-      Automotive Entertainment OC | Digital Fabrication Training
-    </title>
-
-    <!-- Stylesheets -->
-    <link href="css/bootstrap.css" rel="stylesheet" />
-    <link href="css/style.css" rel="stylesheet" />
-    <link href="css/responsive.css" rel="stylesheet" />
-    <!--Color Switcher Mockup-->
-    <link href="css/color-switcher-design.css" rel="stylesheet" />
-
-    <!--Color Themes-->
-    <link
-      id="theme-color-file"
-      href="css/color-themes/redd-color.css"
-      rel="stylesheet"
-    />
-
-    <!-- TikTok Icon -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-      rel="stylesheet"
-    />
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3-Day Digital Fabrication Class · Feb 19–21, 2027 | Automotive Entertainment OC</title>
+    <meta name="description" content="Hands-on 3-day Digital Fabrication Class in Huntington Beach, CA — 3D scanning, reverse engineering and Autodesk Fusion on real cars, with real machines. Feb 19–21, 2027. Fusion 360 pre-class Jan 23." />
     <!--Favicon-->
-
     <link
       rel="apple-touch-icon"
       sizes="57x57"
@@ -101,822 +79,472 @@
     <meta name="msapplication-TileColor" content="#ffffff" />
     <meta name="msapplication-TileImage" content="favs/ms-icon-144x144.png" />
     <meta name="theme-color" content="#ffffff" />
-
-    <!-- Responsive -->
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Social preview: Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://automotiveentertainmentoc.com/" />
+    <meta property="og:title" content="Automotive Entertainment OC" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+      property="og:description"
+      content="Custom vehicle audio solutions in Huntington Beach."
     />
-    <!--[if lt IE 9
-      ]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script
-    ><![endif]-->
-    <!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+    <meta
+      property="og:image"
+      content="https://automotiveentertainmentoc.com/images/logo.png"
+    />
+    <meta property="og:image:alt" content="Automotive Entertainment OC logo" />
 
-    <!--
-      Course page readability: the theme defaults to 14px #777, which is small
-      and below WCAG AA contrast. This audience skews older, so body copy on
-      this page is bumped to 17px and darkened to #333 (12.6:1). Scoped to
-      .course-readable so no other page is affected.
-    -->
-    <style>
-      .course-readable p {
-        font-size: 17px;
-        line-height: 1.8;
-        color: #333333;
+    <!-- Social preview: Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Automotive Entertainment OC" />
+    <meta
+      name="twitter:description"
+      content="Custom vehicle audio solutions in Huntington Beach."
+    />
+    <meta
+      name="twitter:image"
+      content="https://automotiveentertainmentoc.com/images/logo.png"
+    />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-69W735JRRQ"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
       }
-      .course-readable .list-style-one li {
-        font-size: 17px;
-        line-height: 1.75;
-        color: #333333;
-        margin-bottom: 8px;
-      }
-      .course-readable .sec-title .text {
-        font-size: 18px;
-        line-height: 1.8;
-        color: #333333;
-      }
-      .course-readable h3 {
-        font-size: 30px;
-      }
-      .course-readable h4 {
-        font-size: 22px;
-      }
-      .course-readable h5 {
-        font-size: 19px;
-      }
-      .course-readable .theme-btn {
-        font-size: 17px;
-        padding: 16px 34px;
-      }
-      @media (max-width: 767px) {
-        .course-readable p,
-        .course-readable .list-style-one li {
-          font-size: 16px;
-        }
-      }
-    </style>
+      gtag("js", new Date());
+
+      gtag("config", "G-69W735JRRQ");
+    </script>
+
+    <!-- Google CAPTCHA -->
+      <!-- AE site chrome -->
+    <link href="css/fontawesome-all.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+    <link href="css/aeoc-site.css" rel="stylesheet" />
   </head>
+  <body class="ae-home">
+<!-- AE:HEADER -->
+<header class="ae-header" id="ae-header">
+  <div class="ae-nav">
+    <a class="ae-logo" href="index.html" aria-label="Automotive Entertainment OC home">
+      <img src="images/logo-round.png" alt="" />
+      <span class="ae-logo-text">Automotive<b>Entertainment OC</b></span>
+    </a>
 
-  <body>
-    <div class="page-wrapper">
-      <!-- Preloader -->
-      <div class="preloader"></div>
-
-      <!-- Main Header-->
-      <header class="main-header header-style-four">
-        <!--Header Top-->
-        <div class="header-top">
-          <div class="auto-container">
-            <div class="inner-container clearfix">
-              <div class="top-left">
-                <ul class="clearfix">
-                  <li>Custom Vehicle Audio Solutions</li>
-                  <li>
-                    <a href="appointment.html"
-                      >Get A Free Audio Solution Quote Now
-                      <i class="fa fa-long-arrow-alt-right"></i
-                    ></a>
-                  </li>
-                </ul>
-              </div>
-              <div class="top-right clearfix">
-                <p>
-                  <i class="fa fa-phone-volume"></i> Customer Support +1(714)
-                  848 - 8489
-                </p>
-              </div>
-            </div>
+    <nav aria-label="Main">
+      <ul class="ae-menu" id="ae-menu">
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Shop Your Vehicle <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a class="ae-drop-cta" href="appointment.html">Request a Free Quote</a>
+            <a href="services.html">All Upgrade Kits</a>
+            <div class="ae-sep"></div>
+            <span class="ae-drop-label">Custom Builds</span>
+            <a href="package-5.html">Custom Luxury Service</a>
+            <a href="package-6.html">Add-Ons &amp; More Services</a>
           </div>
-        </div>
-        <!-- End Header Top -->
-        <!-- Header Lower -->
-        <div class="header-lower">
-          <div class="auto-container">
-            <div class="main-box clearfix">
-              <!--Logo Box-->
-              <div class="logo-box">
-                <div class="logo">
-                  <a href="index.html"
-                    ><img src="images/logo-3.png" alt=""
-                  /></a>
-                </div>
-              </div>
-              <!--Nav Outer-->
-              <div class="nav-outer clearfix">
-                <nav class="main-menu navbar-expand-md">
-                  <div class="navbar-header">
-                    <button
-                      class="navbar-toggler"
-                      type="button"
-                      data-toggle="collapse"
-                      data-target="#navbarSupportedContent"
-                      aria-controls="navbarSupportedContent"
-                      aria-expanded="false"
-                      aria-label="Toggle navigation"
-                    >
-                      <span class="icon-bar"></span>
-                      <span class="icon-bar"></span>
-                      <span class="icon-bar"></span>
-                    </button>
-                  </div>
-
-                  <div
-                    class="navbar-collapse collapse clearfix"
-                    id="navbarSupportedContent"
-                  >
-                    <ul class="navigation clearfix">
-                      <li>
-                        <a href="index.html">Home</a>
-                      </li>
-                      <li class="dropdown">
-                        <a href="#">About</a>
-                        <ul>
-                          <li><a href="about.html">About Us</a></li>
-                          <li><a href="appointment.html">Appointment</a></li>
-                          <li><a href="process.html">Our Process</a></li>
-                          <li><a href="tech.html">Our Technology</a></li>
-                        </ul>
-                      </li>
-                      <li>
-                        <a href="project.html">Projects</a>
-                      </li>
-                      <li class="dropdown">
-                        <a href="#">Services</a>
-                        <ul>
-                          <li>
-                            <a href="services.html">All Packages</a>
-                          </li>
-                          <li>
-                            <a href="package-1.html">Kit Level 1</a>
-                          </li>
-                          <li>
-                            <a href="package-2.html">Kit Level 2</a>
-                          </li>
-                          <li>
-                            <a href="package-3.html">Kit Level 2+</a>
-                          </li>
-                          <li>
-                            <a href="package-4.html">Kit Level 3</a>
-                          </li>
-                        </ul>
-                      </li>
-
-                      <li class="dropdown has-mega-menu">
-                        <a href="#">Pages</a>
-                        <div class="mega-menu">
-                          <div class="mega-menu-bar row clearfix">
-                            <div class="column col-md-4 col-sm-4 col-xs-12">
-                              <h3>About Us</h3>
-                              <ul>
-                                <li><a href="about.html">About Us</a></li>
-                                <li>
-                                  <a href="appointment.html">Appointments</a>
-                                </li>
-                                <li>
-                                  <a href="process.html">Our Process</a>
-                                </li>
-                                <li>
-                                  <a href="tech.html">Our Technology</a>
-                                </li>
-                                <li>
-                                  <a href="contact.html">Contact Us</a>
-                                </li>
-                              </ul>
-                            </div>
-                            <div class="column col-md-4 col-sm-4 col-xs-12">
-                              <h3>Our Services</h3>
-                              <ul>
-                                <li>
-                                  <a href="services.html">All Packages</a>
-                                </li>
-                                <li>
-                                  <a href="package-1.html">Kit Level 1</a>
-                                </li>
-                                <li>
-                                  <a href="package-2.html">Kit Level 2</a>
-                                </li>
-                                <li>
-                                  <a href="package-3.html">Kit Level 2+</a>
-                                </li>
-                                <li>
-                                  <a href="package-4.html">Kit Level 3</a>
-                                </li>
-                              </ul>
-                            </div>
-                            <div class="column col-md-4 col-sm-4 col-xs-12">
-                              <h3>Upcoming Events</h3>
-                              <ul>
-                                <li>
-                                  <a href="fabClass.html#class">3-Day Digital Fabrication Class (Dec 4-6, 2026)</a>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </li>
-                      <li class="dropdown">
-                        <a href="#">Training</a>
-                        <ul>
-                          <li>
-                            <a href="fabClass.html#class">3-Day Digital Fabrication Class (Dec 4-6, 2026)</a>
-                          </li>
-                        </ul>
-                      </li>
-                      <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                  </div>
-                </nav>
-                <!-- Main Menu End-->
-
-                <!--outer Box-->
-                <div class="outer-box">
-                  <!--Search Box-->
-                  <div class="dropdown dropdown-outer">
-                    <button
-                      class="search-box-btn dropdown-toggle"
-                      type="button"
-                      id="dropdownMenu3"
-                      data-toggle="dropdown"
-                      aria-haspopup="true"
-                      aria-expanded="false"
-                    >
-                      <span class="fa fa-search"></span>
-                    </button>
-                    <ul
-                      class="dropdown-menu pull-right search-panel"
-                      aria-labelledby="dropdownMenu3"
-                    >
-                      <li class="panel-outer">
-                        <div class="form-container">
-                          <form method="post" action="blog.html">
-                            <div class="form-group">
-                              <input
-                                type="search"
-                                name="field-name"
-                                value=""
-                                placeholder="Search Here"
-                                required=""
-                              />
-                              <button type="submit" class="search-btn">
-                                <span class="fa fa-search"></span>
-                              </button>
-                            </div>
-                          </form>
-                        </div>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-                <!--End outer Box-->
-              </div>
-            </div>
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Upgrade Kits <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="services.html">All Packages</a>
+            <a href="package-1.html">Kit Level 1</a>
+            <a href="package-2.html">Kit Level 2</a>
+            <a href="package-3.html">Kit Level 2+ (Mesh)</a>
+            <a href="package-4.html">Kit Level 3</a>
+            <a href="package-5.html">Custom Luxury Service</a>
           </div>
-        </div>
-        <!-- End Header Lower -->
-        <!--Sticky Header-->
-        <div class="sticky-header">
-          <div class="auto-container clearfix">
-            <!--Logo-->
-            <div class="logo pull-left">
-              <a href="index.html" class="img-responsive"
-                ><img src="images/logo-small.png" alt="" title=""
-              /></a>
-            </div>
-
-            <!--Right Col-->
-            <div class="right-col pull-right">
-              <!-- Main Menu -->
-              <nav class="main-menu navbar-expand-md">
-                <div class="navbar-header">
-                  <button
-                    class="navbar-toggler"
-                    type="button"
-                    data-toggle="collapse"
-                    data-target="#navbarSupportedContent1"
-                    aria-controls="navbarSupportedContent1"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation"
-                  >
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                  </button>
-                </div>
-
-                <div
-                  class="navbar-collapse collapse clearfix"
-                  id="navbarSupportedContent1"
-                >
-                  <ul class="navigation clearfix">
-                    <li>
-                      <a href="index.html">Home</a>
-                    </li>
-                    <li class="dropdown">
-                      <a href="#">About</a>
-                      <ul>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="appointment.html">Appointment</a></li>
-                        <li><a href="process.html">Our Process</a></li>
-                        <li><a href="tech.html">Our Technology</a></li>
-                      </ul>
-                    </li>
-                    <li>
-                      <a href="project.html">Projects</a>
-                    </li>
-                    <li class="dropdown">
-                      <a href="#">Services</a>
-                      <ul>
-                        <li>
-                          <a href="services.html">All Packages</a>
-                        </li>
-                        <li>
-                          <a href="package-1.html">Kit Level 1</a>
-                        </li>
-                        <li>
-                          <a href="package-2.html">Kit Level 2</a>
-                        </li>
-                        <li>
-                          <a href="package-3.html">Kit Level 2+</a>
-                        </li>
-                        <li>
-                          <a href="package-4.html">Kit Level 3</a>
-                        </li>
-                      </ul>
-                    </li>
-
-                    <li class="dropdown has-mega-menu">
-                      <a href="#">Pages</a>
-                      <div class="mega-menu">
-                        <div class="mega-menu-bar row clearfix">
-                          <div class="column col-md-4 col-sm-4 col-xs-12">
-                            <h3>About Us</h3>
-                            <ul>
-                              <li><a href="about.html">About Us</a></li>
-                              <li>
-                                <a href="appointment.html">Appointments</a>
-                              </li>
-                              <li>
-                                <a href="process.html">Our Process</a>
-                              </li>
-                              <li>
-                                <a href="tech.html">Our Technology</a>
-                              </li>
-                              <li>
-                                <a href="contact.html">Contact Us</a>
-                              </li>
-                            </ul>
-                          </div>
-                          <div class="column col-md-4 col-sm-4 col-xs-12">
-                            <h3>Our Services</h3>
-                            <ul>
-                              <li>
-                                <a href="services.html">All Packages</a>
-                              </li>
-                              <li>
-                                <a href="package-1.html">Kit Level 1</a>
-                              </li>
-                              <li>
-                                <a href="package-2.html">Kit Level 2</a>
-                              </li>
-                              <li>
-                                <a href="package-3.html">Kit Level 2+</a>
-                              </li>
-                              <li>
-                                <a href="package-4.html">Kit Level 3</a>
-                              </li>
-                            </ul>
-                          </div>
-                          <div class="column col-md-4 col-sm-4 col-xs-12">
-                            <h3>Upcoming Events</h3>
-                            <ul>
-                              <li>
-                                <a href="fabClass.html#class">3-Day Digital Fabrication Class (Dec 4-6, 2026)</a>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </li>
-                    <li class="dropdown">
-                      <a href="#">Training</a>
-                      <ul>
-                        <li>
-                          <a href="fabClass.html#class">3-Day Digital Fabrication Class (Dec 4-6, 2026)</a>
-                        </li>
-                      </ul>
-                    </li>
-                    <li><a href="contact.html">Contact</a></li>
-                  </ul>
-                </div>
-              </nav>
-              <!-- Main Menu End-->
-            </div>
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Fabrication <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="tech.html">Our Technology</a>
+            <a href="process.html">Our Process</a>
+            <a href="project.html">Projects Gallery</a>
           </div>
-        </div>
-        <!--End Sticky Header-->
-      </header>
-      <!--End Main Header -->
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Training <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="fabClass.html#class">3-Day Digital Fabrication Class<br /><small>Feb 19–21, 2027</small></a>
+            <a href="fabClass.html#preclass">Fusion 360 Basics Pre-Class<br /><small>Jan 23, 2027</small></a>
+            <a class="ae-drop-cta" href="fabClass.html#register">Register Now</a>
+          </div>
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Financing/Leasing <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="https://www.synchrony.com/mmc/CR236466305?sitecode=acewel403" target="_blank" rel="noopener noreferrer">Apply with Synchrony</a>
+            <a href="https://bk.snapfinance.com/origination?paramId=3w%2FEWVFzVGcQioSdKn1vuqdr2hNr3A1xiMt4CtG%2BqOVyaWtP4cqpC62lEkK1hZ0tog9ZSjNG2GyQln5HQrzShOzYiaK%2FnFnEZXfXtyBXVEw%3D" target="_blank" rel="noopener noreferrer">Apply with Snap Finance</a>
+            <a href="index.html#financing">Financing Overview</a>
+          </div>
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">Customer Support <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="contact.html">Contact Us</a>
+            <a href="faq.html">Frequently Asked Questions</a>
+            <a href="appointment.html">Book an Appointment</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+          </div>
+        </li>
+        <li class="ae-has-drop">
+          <button type="button" aria-expanded="false">More <i class="fa fa-chevron-down"></i></button>
+          <div class="ae-drop">
+            <a href="about.html">About Us</a>
+            <a href="process.html">How It Works</a>
+            <a href="index.html#contact">Visit the Shop</a>
+          </div>
+        </li>
+        <li class="ae-mobile-book"><a href="appointment.html">Book Now</a></li>
+      </ul>
+    </nav>
 
-      <!--Page Title-->
-      <section
-        class="page-title"
-        style="background-image: url(images/background/8.jpg)"
-      >
-        <div class="auto-container">
-          <div class="inner-container clearfix">
-            <h1>Digital Fabrication Training</h1>
-            <ul class="bread-crumb clearfix">
-              <li><a href="index.html">Home</a></li>
-              <li>Training</li>
+    <div class="ae-tools">
+      <button class="ae-icon-btn" type="button" id="ae-search-open" aria-label="Search the site"><i class="fa fa-search"></i></button>
+      <a class="ae-book" href="appointment.html">Book Now</a>
+      <button class="ae-icon-btn ae-burger" type="button" id="ae-burger" aria-label="Open menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="ae-announce">
+    <a href="fabClass.html#class">Digital Fabrication Class Feb 19–21 · Pre-Class Jan 23 — Reserve Your Seat</a>
+  </div>
+</header>
+
+<div class="ae-search" id="ae-search" role="dialog" aria-label="Search">
+  <button class="ae-search-close" type="button" id="ae-search-close" aria-label="Close search">&times;</button>
+  <div class="ae-search-box">
+    <input type="search" id="ae-search-input" placeholder="Search kits, services, pages…" autocomplete="off" />
+    <ul id="ae-search-results"></ul>
+  </div>
+</div>
+<!-- /AE:HEADER -->
+
+    <main class="fc">
+      <!-- HERO -->
+      <section class="fc-hero" id="class">
+        <div class="ae-wrap fc-hero-grid">
+          <div>
+            <p class="ae-eyebrow fc-left">Digital Fabrication · by Automotive Entertainment</p>
+            <h1>3-Day Digital Fabrication Class</h1>
+            <p class="fc-lead">Learn 3D scanning, reverse engineering and design in Autodesk Fusion the way we use it every day in our shop — on real cars, real parts and real machines.</p>
+            <ul class="fc-facts">
+              <li><i class="fa fa-calendar-alt"></i><div><strong>February 19–21, 2027</strong>Friday – Sunday</div></li>
+              <li><i class="fa fa-clock"></i><div><strong>Check-in 9:30 AM</strong>Class starts 10:00 AM each day</div></li>
+              <li><i class="fa fa-map-marker-alt"></i><div><strong>Huntington Beach, CA</strong>7442 Talbert Ave — at our shop</div></li>
+              <li><i class="fa fa-laptop"></i><div><strong>Laptop required</strong>Setup details sent before class</div></li>
             </ul>
+            <div class="fc-cta">
+              <a class="ae-btn" href="#register" data-show-register>Register Now</a>
+              <a class="ae-btn ae-btn-ghost" href="#preclass">New to Fusion? See the Pre-Class</a>
+            </div>
+          </div>
+          <a class="fc-flyer" href="images/class/class-3day-feb-2027.jpg" target="_blank" rel="noopener"><img src="images/class/class-3day-feb-2027.jpg" alt="3-Day Digital Fabrication Class flyer, February 19–21, 2027" /></a>
+        </div>
+      </section>
+
+      <!-- DIFFERENT -->
+      <section class="ae-section">
+        <div class="ae-wrap">
+          <p class="ae-eyebrow">Why Our Class Is Different</p>
+          <h2 class="ae-section-title">Real Projects. Real Cars. Real Shop.</h2>
+          <p class="ae-section-sub">This isn't a slideshow in a hotel ballroom. You learn inside a working fabrication shop, on the same equipment and workflow we use for our customers.</p>
+          <div class="fc-why">
+            <div><i class="fa fa-car"></i><h3>Real cars, real parts</h3><p>We scan real vehicles and real parts in class — not demo pieces — so you learn how it works on the job.</p></div>
+            <div><i class="fa fa-cogs"></i><h3>Hands-on with our machines</h3><p>Students use our 3D scanners, 3D printers, CNC and laser machines. You don't just watch — you run the equipment.</p></div>
+            <div><i class="fa fa-cube"></i><h3>Start to finish in CAD</h3><p>We teach the software and design process from scan to finished part, step by step, in Autodesk Fusion.</p></div>
+            <div><i class="fa fa-utensils"></i><h3>Lunch provided daily</h3><p>Lunch is provided every day of class, plus snacks and coffee, so you can stay focused on learning.</p></div>
+            <div><i class="fa fa-hand-paper"></i><h3>No sales pitch</h3><p>We don't sell anything in class. No pressure, no upsell — just training.</p></div>
+            <div><i class="fa fa-gift"></i><h3>Gifts &amp; real-world skills</h3><p>We give gifts away, and you leave with skills you can use right away back home or in your shop.</p></div>
           </div>
         </div>
       </section>
-      <!--End Page Title-->
 
-      <!-- Course Details -->
-      <div
-        class="appointment-page course-readable"
-        style="padding-bottom: 70px"
-      >
-        <div class="auto-container">
-          <!-- Overview -->
-          <div class="sec-title" style="text-align: center; margin-bottom: 35px">
-            <h2 style="color: #010101">Digital Fabrication Training</h2>
-            <div class="text" style="max-width: 820px; margin: 14px auto 0">
-              From 3D scanning to bringing actual parts to life — a hands-on
-              workflow for capturing real vehicle geometry and turning it into
-              engineered, install-ready components.
-            </div>
+      <!-- LEARN -->
+      <section class="ae-section fc-dark">
+        <div class="ae-wrap fc-two">
+          <div>
+            <p class="ae-eyebrow fc-left">Course Highlights</p>
+            <h2 class="ae-section-title fc-left-t">What You'll Learn</h2>
+            <ul class="fc-checks">
+              <li>3D scanning real vehicles and parts</li>
+              <li>Turning scan data into usable CAD (reverse engineering)</li>
+              <li>Surfacing and modeling in Autodesk Fusion</li>
+              <li>CAD fundamentals, file setup and organization</li>
+              <li>Preparing and exporting files for 3D printing, CNC and laser</li>
+              <li>Running the machines: 3D printers, CNC and laser</li>
+              <li>The full scan → design → real part workflow we use in our shop</li>
+            </ul>
           </div>
+          <img class="fc-photo" src="images/class/class-photo.jpg" alt="Students learning Autodesk Fusion in a Digital Fabrication class" />
+        </div>
+      </section>
 
-          <!-- Pricing strip -->
-          <div
-            style="
-              background: #010101;
-              color: #fff;
-              border-radius: 12px;
-              padding: 22px 28px;
-              text-align: center;
-              margin-bottom: 45px;
-            "
-          >
-            <strong style="font-size: 21px; line-height: 1.5"
-              >3-Day Digital Fabrication Class &nbsp;·&nbsp; December 4-6,
-              2026 - Huntington Beach, CA &nbsp;·&nbsp; Regular Registration $1,495</strong
-            >
-          </div>
+      <!-- WHO / INCLUDED / BRING -->
+      <section class="ae-section">
+        <div class="ae-wrap fc-three">
+          <div class="fc-box"><h3><i class="fa fa-users"></i> Who Should Attend</h3>
+            <ul><li>Car audio installers &amp; fabricators</li><li>Interior and custom builders</li><li>Shop owners modernizing their workflow</li><li>Anyone ready to learn digital fabrication</li></ul></div>
+          <div class="fc-box"><h3><i class="fa fa-check-circle"></i> What's Included</h3>
+            <ul><li>3 full days of hands-on training</li><li>Lunch every day, plus snacks &amp; coffee</li><li>Time on our 3D scanners, 3D printers, CNC &amp; laser</li><li>Gifts and giveaways</li></ul></div>
+          <div class="fc-box"><h3><i class="fa fa-laptop"></i> What to Bring</h3>
+            <ul><li>Your laptop (required)</li><li>We'll send software setup instructions before class</li><li>New to Fusion? Take the pre-class on January 23</li></ul></div>
+        </div>
+      </section>
 
-          <div class="row clearfix">
-            <!-- Flyer Column -->
-            <div
-              class="image-column col-l g-4 col-md-12 col-sm-12"
-              style="
-                margin-bottom: 30px;
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-              "
-            >
-              <img
-                src="December 4-6-2026.jpg"
-                alt="Digital Fabrication 3-Day Class — December 4-6, 2026"
-                style="
-                  width: 100%;
-                  max-width: 520px;
-                  border-radius: 12px;
-                  display: block;
-                  margin: 0 auto;
-                "
-              />
-              <div style="margin-top: 22px; text-align: center">
-                <a
-                  href="https://buy.stripe.com/bJe9ATe2CeOU71Hcv28k802"
-                  target="_blank"
-                  class="theme-btn btn-style-one"
-                  >Register Now</a
-                >
-              </div>
-            </div>
-
-            <!-- ===== 3-Day Class ===== -->
-            <div class="content-column col-lg-8 col-md-12 col-sm-12">
-              <div
-                id="class"
-                style="
-                  border: 1px solid #ececf1;
-                  border-radius: 12px;
-                  padding: 34px;
-                  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
-                "
-              >
-                <h3 style="color: #010101; margin-bottom: 8px">
-                  3-Day Digital Fabrication Class
-                </h3>
-                <p
-                  style="
-                    color: #ed0000;
-                    font-weight: 700;
-                    font-size: 19px;
-                    margin-bottom: 14px;
-                  "
-                >
-                  📅 December 4-6, 2026 &nbsp;·&nbsp; 📍 Huntington Beach, CA
-                  &nbsp;·&nbsp; Regular Registration $1,495
-                </p>
-                <p
-                  style="
-                    color: #010101;
-                    font-weight: 700;
-                    font-size: 19px;
-                    margin-bottom: 18px;
-                  "
-                >
-                  🕘 Check-in 9:30 AM &nbsp;·&nbsp; Class starts 10:00 AM
-                </p>
-
-                <p style="color: #010101; font-weight: 700; font-size: 18px; margin-bottom: 18px;">
-    💻 Laptop Required — Please bring your own laptop for hands-on training.
-</p>
-                <p>
-                  <strong>From 3D Scanning To Bringing Actual Parts To Life.</strong>
-                  This hands-on training focuses on the front half of the digital
-                  fabrication workflow — capturing real vehicle geometry and turning
-                  it into accurate, buildable CAD. You'll work through 3D scanning,
-                  reverse engineering, and surfacing using the same processes we use
-                  every day in our shop. This is not a theory class — every step is
-                  focused on real-world application and execution.
-                </p>
-
-                <h4 style="color: #010101; margin: 26px 0 14px">
-                  What You'll Learn
-                </h4>
-                <div class="row clearfix">
-                  <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                    <h5 style="color: #ed0000">3D Scanning</h5>
-                    <ul class="list-style-one clearfix">
-                      <li>Capture vehicle geometry using 3D scanning</li>
-                      <li>Scanner setup, coverage &amp; scan quality</li>
-                      <li>Clean up and align raw scan data</li>
-                    </ul>
-                  </div>
-                  <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                    <h5 style="color: #ed0000">Reverse Engineering</h5>
-                    <ul class="list-style-one clearfix">
-                      <li>Turn scan meshes into accurate CAD</li>
-                      <li>Establish reference geometry from a scan</li>
-                      <li>Build dimensionally correct, buildable models</li>
-                    </ul>
-                  </div>
-                  <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                    <h5 style="color: #ed0000">Surfacing</h5>
-                    <ul class="list-style-one clearfix">
-                      <li>Rebuild complex, organic shapes from scan data</li>
-                      <li>Surface continuity and clean transitions</li>
-                      <li>Panels that follow real vehicle contours</li>
-                    </ul>
-                  </div>
-                  <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                    <h5 style="color: #ed0000">Real-World Workflows</h5>
-                    <ul class="list-style-one clearfix">
-                      <li>Shop-proven process from scan to finished part</li>
-                      <li>Working in Fusion 360 end to end</li>
-                      <li>Taking a model through to an install-ready component</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ===== Process, Details & Registration (full width) ===== -->
-          <div
-            style="
-              border: 1px solid #ececf1;
-              border-radius: 12px;
-              padding: 34px;
-              box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
-              margin-top: 30px;
-            "
-          >
-            <p
-              style="
-                text-align: center;
-                font-weight: 700;
-                letter-spacing: 1px;
-                color: #010101;
-                background: #f7f7f9;
-                border-radius: 8px;
-                padding: 14px;
-                margin: 0 0 24px;
-              "
-            >
-              SCAN → REVERSE ENGINEER → SURFACE → REAL PARTS
-            </p>
-
-            <div class="row clearfix">
-              <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                <h4 style="color: #010101; margin-bottom: 10px">
-                  What's Included
-                </h4>
-                <ul class="list-style-one clearfix">
-                  <li>Lunch, snacks &amp; coffee provided all three days</li>
-                  <li>Networking with fabricators &amp; enthusiasts</li>
-                </ul>
-              </div>
-              <div class="column col-md-6 col-sm-12" style="margin-bottom: 18px">
-                <h4 style="color: #010101; margin-bottom: 10px">
-                  Who Should Attend
-                </h4>
-                <ul class="list-style-one clearfix">
-                  <li>Installers &amp; fabricators</li>
-                  <li>Shop owners</li>
-                  <li>Audio professionals</li>
-                  <li>Anyone modernizing their workflow</li>
-                </ul>
-              </div>
-            </div>
-
-            <div style="text-align: center; margin-top: 10px">
-              <p style="color: #333333; max-width: 760px; margin: 0 auto 22px">
-                By the end of the class, you'll understand how to take a vehicle
-                from raw scan data to engineered, install-ready components using
-                a structured digital fabrication process.
-              </p>
-
-              <a
-                href="https://buy.stripe.com/bJe9ATe2CeOU71Hcv28k802"
-                target="_blank"
-                class="theme-btn btn-style-one"
-                >Register · Dec 4–6 · $1,495</a
-              >
-              <p style="margin-top: 16px; font-size: 15px; color: #555555">
-                🔒 Secure checkout powered by Stripe.
-              </p>
-            </div>
+      <!-- PRE-CLASS -->
+      <section class="ae-section fc-soft" id="preclass">
+        <div class="ae-wrap fc-two">
+          <a class="fc-flyer" href="images/class/preclass-jan-2027.jpg" target="_blank" rel="noopener"><img src="images/class/preclass-jan-2027.jpg" alt="Fusion 360 Basics Pre-Class flyer, January 23, 2027" /></a>
+          <div>
+            <p class="ae-eyebrow fc-left">Pre-Class · Saturday, January 23, 2027</p>
+            <h2 class="ae-section-title fc-left-t">Autodesk Fusion 360 Basics</h2>
+            <p class="fc-lead fc-lead-dark">A one-day pre-class for first-time attendees or anyone who needs the basics. We'll go through all the essentials to get you ready for the 3-day class.</p>
+            <ul class="fc-checks fc-checks-dark">
+              <li>Fusion 360 essentials</li><li>3D modeling</li><li>Basic modifications &amp; designs</li>
+              <li>Best practices</li><li>File setup &amp; export</li><li>Class preparation</li>
+            </ul>
+            <p class="fc-note"><strong>Check-in 9:30 AM · Class starts 10:00 AM.</strong> The full pre-class fee is credited toward the 3-day class when you attend it.</p>
           </div>
         </div>
+      </section>
+
+      <!-- REGISTER CTA (prices stay hidden until clicked) -->
+      <section class="ae-section fc-gate" id="register">
+        <div class="ae-wrap" style="text-align:center">
+          <p class="ae-eyebrow">Ready to Join Us?</p>
+          <h2 class="ae-section-title">Reserve Your Seat</h2>
+          <p class="ae-section-sub">Choose the 3-day class, the Fusion 360 pre-class, or both. Hold your seat with a deposit or pay in full.</p>
+          <button type="button" class="ae-btn fc-gate-btn" data-show-register>Register Now</button>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="ae-section" id="pricing" hidden>
+        <div class="ae-wrap">
+          <p class="ae-eyebrow">Tuition &amp; Registration</p>
+          <h2 class="ae-section-title">Reserve Your Seat</h2>
+          <p class="ae-section-sub">3-day class tuition is <strong>$1,450</strong>. Hold your seat with a $500 deposit, or pay in full. Every dollar of your deposit or pre-class fee goes toward your tuition.</p>
+          <div class="fc-prices">
+            <div class="fc-price">
+              <span class="fc-tag">Pre-Class · Jan 23</span>
+              <h3>Fusion 360 Basics</h3>
+              <div class="fc-amt">$350</div>
+              <p>One day. The full $350 is credited toward the 3-day class — you'd owe $1,100.</p>
+              <a class="ae-btn ae-btn-block" data-pay="preclass" href="#">Pre-Register · Pre-Class</a>
+            </div>
+            <div class="fc-price is-main">
+              <span class="fc-tag">Hold Your Seat</span>
+              <h3>3-Day Class Deposit</h3>
+              <div class="fc-amt">$500</div>
+              <p>Holds your seat for Feb 19–21. The remaining $950 balance is due before class.</p>
+              <a class="ae-btn ae-btn-block" data-pay="deposit" href="#">Pre-Register · Deposit</a>
+            </div>
+            <div class="fc-price">
+              <span class="fc-tag">3 Days · Feb 19–21</span>
+              <h3>Pay in Full</h3>
+              <div class="fc-amt">$1,450</div>
+              <p>Full tuition for the 3-day class. Nothing more to pay.</p>
+              <a class="ae-btn ae-btn-block" data-pay="full" href="#">Pre-Register · Pay in Full</a>
+            </div>
+          </div>
+          <!-- ONLINE PRE-REGISTRATION -->
+          <div class="fc-reg" id="preregister">
+            <h3>Pre-Register Online</h3>
+            <p class="fc-reg-sub">Fill this out, then you'll go to secure Stripe checkout to pay and lock in your seat.</p>
+            <form id="fc-reg-form" novalidate>
+              <div class="fc-reg-grid">
+                <label>Full name*<input name="name" required autocomplete="name"></label>
+                <label>Phone*<input name="phone" type="tel" required autocomplete="tel"></label>
+                <label>Email*<input name="email" type="email" required autocomplete="email"></label>
+                <label>Business / shop name<input name="business" autocomplete="organization"></label>
+                <label class="fc-reg-full">I'm registering for*
+                  <select name="option" required>
+                    <option value="">Choose one…</option>
+                    <option value="deposit">3-Day Class (Feb 19–21) — $500 deposit</option>
+                    <option value="full">3-Day Class (Feb 19–21) — pay in full $1,450</option>
+                    <option value="preclass">Fusion 360 Pre-Class only (Jan 23) — $350</option>
+                    <option value="both">Pre-Class (Jan 23) + 3-Day Class (Feb 19–21)</option>
+                  </select>
+                </label>
+                <label>Fusion 360 / CAD experience
+                  <select name="experience"><option>None</option><option>Some</option><option>Comfortable</option></select>
+                </label>
+                <label>How did you hear about us?<input name="source" placeholder="Instagram, YouTube, friend…"></label>
+                <label class="fc-reg-full">Questions or notes<textarea name="notes" rows="3"></textarea></label>
+              </div>
+              <button type="submit" class="ae-btn fc-reg-btn">Continue to Secure Payment</button>
+              <p class="fc-reg-status" role="status"></p>
+            </form>
+            <div class="fc-reg-done" hidden></div>
+          </div>
+          <p class="fc-small">Questions before you sign up? Call <a href="tel:+17148488489">(714) 848-8489</a> or email <a href="mailto:customerservice@ae-hb.com">customerservice@ae-hb.com</a>.</p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="ae-section fc-soft">
+        <div class="ae-wrap fc-faq">
+          <h2 class="ae-section-title">Questions</h2>
+          <details open><summary>Do I need CAD experience?</summary><p>No. If you're new to Autodesk Fusion, take the Fusion 360 Basics pre-class on January 23 — it covers the essentials so you're ready for the 3-day class, and the full pre-class fee goes toward your tuition.</p></details>
+          <details><summary>How does registration work?</summary><p>Click Register to see tuition and payment options. You can hold your seat with a deposit or pay in full — your deposit and pre-class fee both count toward your tuition.</p></details>
+          <details><summary>Will I actually use the machines?</summary><p>Yes. Students work hands-on with our 3D scanners, 3D printers, CNC and laser machines, on real cars and real parts.</p></details>
+          <details><summary>Is food included?</summary><p>Yes — lunch is provided every day, plus snacks and coffee.</p></details>
+          <details><summary>Will you try to sell me equipment or software?</summary><p>No. We don't sell anything in class. It's training, start to finish.</p></details>
+          <details><summary>What should I bring?</summary><p>Your laptop. We'll send software setup instructions before class.</p></details>
+          <details><summary>Where is the class?</summary><p>At our shop: 7442 Talbert Ave, Huntington Beach, CA. Check-in is 9:30 AM and class starts at 10:00 AM each day.</p></details>
+        </div>
+      </section>
+    </main>
+
+<!-- AE:FOOTER -->
+<footer class="ae-footer">
+  <div class="ae-footer-grid">
+    <div class="ae-footer-brand">
+      <a href="index.html"><img src="images/logo-round.png" alt="Automotive Entertainment OC" /></a>
+      <p>7442 Talbert Ave, Huntington Beach, CA</p>
+      <p><a href="tel:+17148488489">(714) 848-8489</a> · <a href="mailto:customerservice@ae-hb.com">customerservice@ae-hb.com</a></p>
+      <p>Mon–Fri 9am–6pm · Sat 8am–3pm · Sun Closed</p>
+      <div class="ae-social">
+        <a href="https://www.instagram.com/automotive_entertainment_hb/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/people/Automotive-Entertainment-Huntington-Beach/100039086185296/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@automotive_Entertainment" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.yelp.com/biz/automotive-entertainment-huntington-beach" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+        <a href="https://g.co/kgs/kdrCLsH" aria-label="Google"><i class="fab fa-google"></i></a>
       </div>
-      <!-- End Course Details -->
-
-
-      <!-- Main Footer -->
-      <footer
-        class="main-footer"
-        style="background-image: url(images/background/4.jpg)"
-      >
-        <div class="auto-container">
-          <!--Widgets Section-->
-          <div class="widgets-section">
-            <div class="row clearfix">
-              <!--Footer Column-->
-              <div class="footer-column col-lg-3 col-md-6 col-sm-12">
-                <div class="footer-widget about-widget">
-                  <div class="footer-logo">
-                    <figure>
-                      <a href="index.html"
-                        ><img src="images/footer-logo.png" alt=""
-                      /></a>
-                    </figure>
-                  </div>
-                  <div class="widget-content">
-                    <div class="text">
-                      © Automotive Entertainment OC 2025 . All rights reserved .
-                      Empowering businesses with cutting edge full-stack
-                      solutions and innovative digital experiences
-                    </div>
-                    <h4>Follow Us :</h4>
-                    <ul class="social-icon-one">
-                      <li>
-                        <a
-                          href="https://www.instagram.com/automotive_entertainment_hb/"
-                          ><span class="fab fa-instagram"></span
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.facebook.com/people/Automotive-Entertainment-Huntington-Beach/100039086185296/"
-                          ><span class="fab fa-facebook-f"></span
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.tiktok.com/@automotive_Entertainment"
-                          ><span class="fab fa-tiktok"></span
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.yelp.com/biz/automotive-entertainment-huntington-beach"
-                          ><span class="fab fa-yelp"></span
-                        ></a>
-                      </li>
-                      <li>
-                        <a href="https://g.co/kgs/kdrCLsH"
-                          ><span class="fab fa-google-plus-g"></span
-                        ></a>
-                      </li>
-                      <li>
-                        <a href="https://github.com/d-velopr"
-                          ><span class="fab fa-github"></span
-                        ></a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <!--Footer Column-->
-              <div class="footer-column col-lg-3 col-md-6 col-sm-12">
-                <div class="footer-widget services-widget">
-                  <h2 class="widget-title">Our Services</h2>
-                  <div class="widget-content">
-                    <ul class="services-list">
-                      <li><a href="about.html">About Us</a></li>
-                      <li><a href="contact.html">Contact</a></li>
-                      <li><a href="faq.html">FAQ</a></li>
-                      <li><a href="terms.html">Terms & Conditions</a></li>
-                      <li><a href="privacy.html">Privacy</a></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <!--Footer Column-->
-              <div class="footer-column col-lg-3 col-md-6 col-sm-12">
-                <!--Footer Column-->
-                <div class="footer-widget gallery-widget">
-                  <h2 class="widget-title">Synchrony Leasing</h2>
-                  <!--Footer Column-->
-                  <div class="widget-content">
-                    <a
-                      href="https://www.synchrony.com/mmc/CR236466305?sitecode=acewel403"
-                      ><img
-                        alt="Flexible financing available through Synchrony"
-                        src="images/syn.png"
-                        style="box-shadow: 4px 2px 6px #010101; border: none"
-                    /></a>
-                  </div>
-                </div>
-              </div>
-
-              <!--Snap Leasing Banner Column-->
-              <div class="footer-column col-lg-3 col-md-6 col-sm-12">
-                <!--Footer Column-->
-                <div class="footer-widget news-widget">
-                  <h2 class="widget-title">Snap Leasing</h2>
-                  <!--Footer Column-->
-                  <div class="widget-content">
-                    <!-- Banner ? -->
-                    <a
-                      href="https://bk.snapfinance.com/origination?paramId=3w%2FEWVFzVGcQioSdKn1vuqdr2hNr3A1xiMt4CtG%2BqOVyaWtP4cqpC62lEkK1hZ0tog9ZSjNG2GyQln5HQrzShOzYiaK%2FnFnEZXfXtyBXVEw%3D"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      ><img
-                        src="https://app.snapfinance.com/images/apply_image_08.jpeg"
-                        alt="Snap Finance - Apply Here"
-                        style="box-shadow: 4px 2px 6px #010101; border: none"
-                    /></a>
-                    <!-- /Banner -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!--Footer Bottom-->
-        <div class="footer-bottom">
-          <div class="auto-container">
-            <div class="copyright-text">
-              <p>
-                Copyrights © 2025 All Rights Reserved. by
-                <a href="https://dvelupmint.com/"> Dvelupmint</a>
-              </p>
-            </div>
-          </div>
-        </div>
-      </footer>
-      <!-- End Main Footer -->
     </div>
-    <!--End pagewrapper-->
-
-    <!--Scroll to top-->
-    <div class="scroll-to-top scroll-to-target" data-target="html">
-      <span class="icon fa fa-angle-double-up"></span>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="services.html">All Upgrade Kits</a></li>
+        <li><a href="package-5.html">Custom Luxury Service</a></li>
+        <li><a href="package-6.html">Add-Ons &amp; More</a></li>
+        <li><a href="appointment.html">Free Quote</a></li>
+      </ul>
     </div>
+    <div>
+      <h4>Company Info</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="tech.html">Our Technology</a></li>
+        <li><a href="process.html">Our Process</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="fabClass.html">Training Classes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Customer Support</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="appointment.html">Book an Appointment</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Financing</h4>
+      <div class="ae-finance-logos">
+        <a href="https://www.synchrony.com/mmc/CR236466305?sitecode=acewel403" target="_blank" rel="noopener noreferrer"><img src="images/syn.png" alt="Synchrony financing" /></a>
+        <a href="https://bk.snapfinance.com/origination?paramId=3w%2FEWVFzVGcQioSdKn1vuqdr2hNr3A1xiMt4CtG%2BqOVyaWtP4cqpC62lEkK1hZ0tog9ZSjNG2GyQln5HQrzShOzYiaK%2FnFnEZXfXtyBXVEw%3D" target="_blank" rel="noopener noreferrer"><img src="https://app.snapfinance.com/images/apply_image_08.jpeg" alt="Snap Finance - Apply" /></a>
+      </div>
+    </div>
+  </div>
+  <div class="ae-footer-bottom">
+    © <span class="ae-year">2026</span> Automotive Entertainment OC. All Rights Reserved. · Site by <a href="https://dvelupmint.com/">Dvelupmint</a>
+  </div>
+</footer>
+<button class="ae-top" id="ae-top" type="button" aria-label="Back to top"><i class="fa fa-angle-up"></i></button>
+<!-- /AE:FOOTER -->
 
-    <script src="js/jquery.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery-ui.js"></script>
-    <script src="js/jquery.fancybox.js"></script>
-    <script src="js/owl.js"></script>
-    <script src="js/appear.js"></script>
-    <script src="js/wow.js"></script>
-    <script src="js/mixitup.js"></script>
-    <script src="js/script.js"></script>
-    <script src="js/color-settings.js"></script>
+    <script src="js/aeoc-products.js"></script>
+    <script src="js/aeoc-site.js"></script>
+    <script>
+      /* Class payment links (Stripe Payment Links). Paste each link between the quotes.
+         Until a link is set, its button calls the shop instead. */
+      var CLASS_LINKS = {
+        preclass: "https://buy.stripe.com/5kQ4gz6Aa36c4Tz52A8k803",   // Fusion 360 Basics Pre-Class — $350
+        deposit: "https://buy.stripe.com/7sYcN59MmeOU85L9iQ8k804",    // 3-Day Class Deposit — $500
+        full: "https://buy.stripe.com/dRmeVdaQqayE71HamU8k805"        // 3-Day Class Pay in Full — $1,450
+      };
+      // Show tuition only after the visitor clicks Register
+      var gate = document.getElementById("register"), pricing = document.getElementById("pricing");
+      var openPricing = function (e) {
+        if (e) e.preventDefault();
+        pricing.hidden = false; gate.hidden = true;
+        pricing.scrollIntoView({ behavior: "smooth", block: "start" });
+      };
+      document.querySelectorAll("[data-show-register]").forEach(function (b) { b.addEventListener("click", openPricing); });
+      if (location.hash === "#register" || location.hash === "#pricing") { pricing.hidden = false; gate.hidden = true; setTimeout(function () { pricing.scrollIntoView(); }, 50); }
+      // Every price button opens the pre-registration form with that option chosen
+      var form = document.getElementById("fc-reg-form");
+      document.querySelectorAll("[data-pay]").forEach(function (a) {
+        a.href = "#preregister";
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          form.option.value = a.getAttribute("data-pay");
+          document.getElementById("preregister").scrollIntoView({ behavior: "smooth", block: "start" });
+          setTimeout(function () { form.name.focus({ preventScroll: true }); }, 500);
+        });
+      });
+
+      var SHEET_URL = "https://script.google.com/macros/s/AKfycbxDXpZmNTgnvFlNxPuWNRU7hrXfkjDxdX14GZQWpXBEx1OPiUiq9jNwVn6Oyp-hadI8/exec";
+      var LABELS = {
+        deposit: "3-Day Class Feb 19-21 — $500 deposit (balance $950)",
+        full: "3-Day Class Feb 19-21 — pay in full $1,450",
+        preclass: "Fusion 360 Pre-Class Jan 23 — $350 (credited toward 3-day)",
+        both: "Pre-Class Jan 23 ($350) + 3-Day Class Feb 19-21 ($1,450 total; $1,100 after credit)"
+      };
+      var esc = function (t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; };
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var st = form.querySelector(".fc-reg-status");
+        var v = function (n) { return (form[n].value || "").trim(); };
+        if (!v("name") || !v("phone") || !/^\S+@\S+\.\S+$/.test(v("email")) || !v("option")) {
+          st.textContent = "Please fill in your name, phone, a valid email and which class."; st.className = "fc-reg-status err"; return;
+        }
+        var id = "CLS-" + Date.now().toString(36).toUpperCase();
+        var fd = new FormData();
+        fd.append("username", v("name"));
+        fd.append("email", v("email"));
+        fd.append("phone", v("phone"));
+        fd.append("subject", "CLASS PRE-REGISTRATION " + id + ": " + LABELS[v("option")]);
+        fd.append("message",
+          "Pre-registration " + id +
+          "\nClass: " + LABELS[v("option")] +
+          "\nBusiness: " + (v("business") || "—") +
+          "\nCAD experience: " + v("experience") +
+          "\nHeard about us: " + (v("source") || "—") +
+          "\nNotes: " + (v("notes") || "—") +
+          "\nNext step: CONFIRM SEAT AND SEND PAYMENT LINK");
+        var btn = form.querySelector("button"); btn.disabled = true;
+        st.textContent = "Sending…"; st.className = "fc-reg-status";
+        var link = CLASS_LINKS[v("option") === "both" ? "preclass" : v("option")];
+        var timeout = new Promise(function (r) { setTimeout(r, 8000); });
+        Promise.race([fetch(SHEET_URL, { method: "POST", body: fd }), timeout])
+          .catch(function () {})
+          .then(function () {
+            if (link) {
+              window.location.href = link + (link.indexOf("?") === -1 ? "?" : "&") +
+                "client_reference_id=" + encodeURIComponent(id) + "&prefilled_email=" + encodeURIComponent(v("email"));
+              return;
+            }
+            var done = document.querySelector(".fc-reg-done");
+            done.innerHTML = "<h3>You're Pre-Registered, " + esc(v("name").split(" ")[0]) + "!</h3>" +
+              "<p>We received your pre-registration for <strong>" + esc(LABELS[v("option")]) + "</strong>.</p>" +
+              "<p>We'll contact you at " + esc(v("phone")) + " or " + esc(v("email")) + " to confirm your seat and send your payment details.</p>" +
+              "<p class=\"fc-small\">Confirmation #" + id + " · Questions? Call <a href=\"tel:+17148488489\">(714) 848-8489</a></p>";
+            form.hidden = true; done.hidden = false;
+            done.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+      });
+    </script>
   </body>
 </html>
